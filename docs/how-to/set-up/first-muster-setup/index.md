@@ -150,6 +150,10 @@ needs something your earlier setup did not do.
   so itself. A profile that already has the extension on needs nothing. One
   ready profile you chose is enough to go on.
 
+  On Windows, once a profile is ready, this screen also says where to look
+  if you don't see Blowhorn's icon by the clock. See
+  [Keep the icon in sight](/docs/how-to/set-up/install-on-windows-preview/#keep-the-icon-in-sight).
+
   If Google Chrome is on this computer but has never
   been opened, setup stops on its own screen before the welcome, and
   again here if that changed, and asks you to open Google Chrome once.
@@ -165,7 +169,9 @@ needs something your earlier setup did not do.
   why in the lower-right corner and the screen keeps its one message.
   **Check again** stays on Getting ready for the install itself. If a step
   does stop with something wrong, its screen says what stopped in one
-  sentence, and **Copy details** keeps the full details for support. See
+  sentence, and **Copy details** keeps the details for support: the command
+  that failed, the Blowhorn version, the exit code and the reason, with tokens,
+  email addresses and your user folder's name left out. See
   [Install the Chrome extension](/docs/how-to/set-up/install-the-chrome-extension/).
 - **First activity:** pick a platform to start with. Platforms with an
   account you signed in to come first, and the rest say they need an account

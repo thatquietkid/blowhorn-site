@@ -14,12 +14,12 @@
       })();
     </script>
 <title>blowhorn find: Blowhorn</title>
-    <meta name="description" content="Search Bluesky and GitHub for posts, issues, and pull requests matching a query, with optional date, author, and relevancy filters.">
+    <meta name="description" content="Search Bluesky, GitHub and Reddit for posts, issues, and pull requests matching a query, with optional date, author, and relevancy filters.">
     <link rel="canonical" href="https://blowhorn.ai/docs/reference/cli/find/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Blowhorn">
     <meta property="og:title" content="blowhorn find: Blowhorn">
-    <meta property="og:description" content="Search Bluesky and GitHub for posts, issues, and pull requests matching a query, with optional date, author, and relevancy filters.">
+    <meta property="og:description" content="Search Bluesky, GitHub and Reddit for posts, issues, and pull requests matching a query, with optional date, author, and relevancy filters.">
     <meta property="og:url" content="https://blowhorn.ai/docs/reference/cli/find/">
     <meta property="og:image" content="https://blowhorn.ai/assets/brand/marketing/blowhorn-og-1200x630.png">
     <meta property="og:image:type" content="image/png">
@@ -29,7 +29,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@blowhorn_ai">
     <meta name="twitter:title" content="blowhorn find: Blowhorn">
-    <meta name="twitter:description" content="Search Bluesky and GitHub for posts, issues, and pull requests matching a query, with optional date, author, and relevancy filters.">
+    <meta name="twitter:description" content="Search Bluesky, GitHub and Reddit for posts, issues, and pull requests matching a query, with optional date, author, and relevancy filters.">
     <meta name="twitter:image" content="https://blowhorn.ai/assets/brand/marketing/blowhorn-og-1200x630.png">
     <meta name="twitter:image:alt" content="The Blowhorn logo: the Crowhorn icon beside the Blowhorn wordmark">
 
@@ -39,8 +39,9 @@
     <link rel="icon" href="/assets/brand/logo/blowhorn-favicon-32.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/assets/brand/logo/blowhorn-apple-touch-icon-180.png"><link rel="preload" href="/scss/main.min.7c6f639dd06f53a9fb79108f6b6aa0547de79b76ba4cba8e2196455011b4520b.css" as="style" integrity="sha256-fG9jndBvU6n7eRCPa2qgVH3nm3a6TLqOIZZFUBG0Ugs=" crossorigin="anonymous">
 <link href="/scss/main.min.7c6f639dd06f53a9fb79108f6b6aa0547de79b76ba4cba8e2196455011b4520b.css" rel="stylesheet" integrity="sha256-fG9jndBvU6n7eRCPa2qgVH3nm3a6TLqOIZZFUBG0Ugs=" crossorigin="anonymous">
-
-<link rel="stylesheet" href="/css/site.min.6d642bcafbe85d852de279ec16f85b80074957f3369540a9295abfad004a9e91.css" integrity="sha384-sXYS43D2Wg8QX2OVv6FN/+Ta5xBLXXxGpK7kDITkfO7WEMHhwBptiV0CIDp1OgAS">
+<link rel="preload" href="/assets/brand/fonts/BricolageGrotesque-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/brand/fonts/InstrumentSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.min.c783d78ac50bc2b0df190787e4985bdcf8b387bdf0a917f66fe30b232c5240a5.css" integrity="sha384-2S0SkBZlpT7Myyx+j9kKllj9IQn48KCZkKj5v55+wa2De/1ArPKb0KgXsCzeScDE">
 
     <script src="/js/vendor/jquery.min.fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a.js" integrity="sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs"></script>
     <script src="/js/vendor/lunr.min.d802a4db88ab7be6be90d8c44a31a0f1697db28c254179baa75e704d51723068.js" integrity="sha384-ApLttwoVC2SrBrYyz70u4FQ1LIX5gCCI5Qv5iW2N/3HoJKgeYS5JefhQ8bPS7KfI"></script>
@@ -240,7 +241,7 @@
   <form class="td-sidebar__search d-flex align-items-center">
     <div class="td-search td-search--offline">
       <div class="td-search__icon"></div>
-      <input type="search" name="q" class="td-search__input form-control" placeholder="Search this site…" aria-label="Search this site…" autocomplete="off" data-offline-search-index-json-src="/offline-search-index.f4053be58d9896d0c839f39b65626afd.json" data-offline-search-base-href="/" data-offline-search-max-results="10">
+      <input type="search" name="q" class="td-search__input form-control" placeholder="Search this site…" aria-label="Search this site…" autocomplete="off" data-offline-search-index-json-src="/offline-search-index.da2bf82a275c4730de35572923c6545d.json" data-offline-search-base-href="/" data-offline-search-max-results="10">
       <button type="submit" class="visually-hidden">Search this site…</button>
     </div>
     <button class="td-sidebar__toggle" type="button" aria-controls="td-section-nav" aria-expanded="false">Docs menu</button>
@@ -296,7 +297,7 @@
     <div class="td-sidebar-row"><a href="/docs/how-to/publish/" class="align-left ps-0 td-sidebar-link td-sidebar-link__section" id="m-docshow-topublish"><span class="">Publish</span></a><button type="button" class="td-sidebar-fold" aria-expanded="false" aria-controls="m-docshow-topublish-ul"><span class="visually-hidden">Publish</span></button></div>
     <ul class="ul-3 foldable" id="m-docshow-topublish-ul" hidden>
       <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docshow-topublishapprove-ai-app-posts-li">
-    <a href="/docs/how-to/publish/approve-ai-app-posts/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docshow-topublishapprove-ai-app-posts"><span class="">Approve posts an AI app wrote</span></a>
+    <a href="/docs/how-to/publish/approve-ai-app-posts/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docshow-topublishapprove-ai-app-posts"><span class="">Approve held posts</span></a>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docshow-topublishpost-content-li">
     <a href="/docs/how-to/publish/post-content/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docshow-topublishpost-content"><span class="">Post content</span></a>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docshow-topublishmanage-the-content-worksheet-li">
@@ -330,6 +331,10 @@
     <a href="/docs/how-to/grow/build-a-github-audience/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docshow-togrowbuild-a-github-audience"><span class="">Build a GitHub audience</span></a>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docshow-togrowfind-on-github-li">
     <a href="/docs/how-to/grow/find-on-github/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docshow-togrowfind-on-github"><span class="">Find issues and pull requests on GitHub</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docshow-togrowfind-on-reddit-li">
+    <a href="/docs/how-to/grow/find-on-reddit/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docshow-togrowfind-on-reddit"><span class="">Find posts on Reddit</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docshow-togrowwatch-keywords-li">
+    <a href="/docs/how-to/grow/watch-keywords/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docshow-togrowwatch-keywords"><span class="">Watch keywords</span></a>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docshow-togrowaccept-invitations-li">
     <a href="/docs/how-to/grow/accept-invitations/" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docshow-togrowaccept-invitations"><span class="">Accept incoming invitations</span></a>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docshow-togrowsquatter-sweep-li">
@@ -486,6 +491,8 @@
     <a href="/docs/reference/cli/classify-url/" title="blowhorn classify-url" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsreferencecliclassify-url"><span class="">classify-url</span></a>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docsreferenceclicomment-li">
     <a href="/docs/reference/cli/comment/" title="blowhorn comment" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsreferenceclicomment"><span class="">comment</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docsreferenceclicommunities-li">
+    <a href="/docs/reference/cli/communities/" title="blowhorn communities" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsreferenceclicommunities"><span class="">communities</span></a>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docsreferencecliconfig-li">
     <a href="/docs/reference/cli/config/" title="blowhorn config" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsreferencecliconfig"><span class="">config</span></a>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docsreferenceclicontent-li">
@@ -496,6 +503,8 @@
     <a href="/docs/reference/cli/diagnostics/" title="blowhorn diagnostics" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsreferenceclidiagnostics"><span class="">diagnostics</span></a>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child active-path" id="m-docsreferenceclifind-li">
     <a href="/docs/reference/cli/find/" title="blowhorn find" class="align-left ps-0 active td-sidebar-link td-sidebar-link__page" id="m-docsreferenceclifind"><span class="td-sidebar-nav-active-item">find</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docsreferenceclifindings-li">
+    <a href="/docs/reference/cli/findings/" title="blowhorn findings" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsreferenceclifindings"><span class="">findings</span></a>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docsreferenceclifollow-li">
     <a href="/docs/reference/cli/follow/" title="blowhorn follow" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsreferenceclifollow"><span class="">follow</span></a>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docsreferencecligithub-li">
@@ -538,6 +547,8 @@
     <a href="/docs/reference/cli/uninstall/" title="blowhorn uninstall" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsreferencecliuninstall"><span class="">uninstall</span></a>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docsreferencecliupgrade-li">
     <a href="/docs/reference/cli/upgrade/" title="blowhorn upgrade" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsreferencecliupgrade"><span class="">upgrade</span></a>
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docsreferencecliwatch-li">
+    <a href="/docs/reference/cli/watch/" title="blowhorn watch" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsreferencecliwatch"><span class="">watch</span></a>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-docsreferencecliwithdraw-li">
     <a href="/docs/reference/cli/withdraw/" title="blowhorn withdraw" class="align-left ps-0 td-sidebar-link td-sidebar-link__page" id="m-docsreferencecliwithdraw"><span class="">withdraw</span></a>
   </li>
@@ -701,10 +712,10 @@
     <span class="visually-hidden" role="status" aria-live="polite" data-copy-markdown-status></span>
   </div>
 </div>
-<p class="body-lg docs-lead">Search Bluesky and GitHub for posts, issues, and pull requests matching a query, with optional date, author, and relevancy filters.</p>
+<p class="body-lg docs-lead">Search Bluesky, GitHub and Reddit for posts, issues, and pull requests matching a query, with optional date, author, and relevancy filters.</p>
 <!-- Generated by cargo xtask docs cli-reference from schemas/dist/openapi.yaml. Do not edit; run `make cli-reference`. -->
 <p><a id="blowhorn-find"></a></p>
-<p>Search Bluesky and GitHub for posts, issues, and pull requests matching a query, with optional date, author, and relevancy filters. Read-only: results are printed, never posted, and no browser is opened.</p>
+<p>Search Bluesky, GitHub and Reddit for posts, issues, and pull requests matching a query, with optional date, author, and relevancy filters. Read-only: results are printed and nothing is ever posted. Bluesky and GitHub are searched through their APIs. Reddit is searched in the profile's own signed-in Google Chrome, paced and within daily limits, and only while the reddit_reading setting is on (off by default).</p>
 <figure class="term term-output" data-lang="text">
   <figcaption class="term-bar">
     <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
@@ -729,7 +740,7 @@
       <td><span class="table-key"><code>--query</code>, <code>-q</code></span></td>
       <td>string</td>
       <td></td>
-      <td class="table-desc">Search query string (Lucene syntax supported)</td>
+      <td class="table-desc">Words to search for; quote a phrase to keep it together. Bluesky also takes Lucene syntax</td>
     </tr>
     <tr>
       <td><span class="table-key"><code>--sort</code></span></td>
@@ -789,7 +800,7 @@
       <td><span class="table-key"><code>--limit</code></span></td>
       <td>integer</td>
       <td><code>25</code></td>
-      <td class="table-desc">Max results (1-100, default 25)</td>
+      <td class="table-desc">Max results. From 1 to 100.</td>
     </tr>
     <tr>
       <td><span class="table-key"><code>--repo</code></span></td>
@@ -810,6 +821,18 @@
       <td class="table-desc">GitHub only: open, closed, or all (default: open)</td>
     </tr>
     <tr>
+      <td><span class="table-key"><code>--subreddit</code></span></td>
+      <td>string</td>
+      <td></td>
+      <td class="table-desc">Reddit only: search one subreddit, by its name or a link to it</td>
+    </tr>
+    <tr>
+      <td><span class="table-key"><code>--window</code></span></td>
+      <td>string</td>
+      <td></td>
+      <td class="table-desc">Reddit only, with <code>--sort</code> top: hour, day, week, month, year or all</td>
+    </tr>
+    <tr>
       <td><span class="table-key"><code>--json</code></span></td>
       <td>boolean</td>
       <td><code>false</code></td>
@@ -819,7 +842,7 @@
       <td><span class="table-key"><code>--platform</code></span></td>
       <td>string</td>
       <td></td>
-      <td class="table-desc">Platform scope for <code>blowhorn find</code>. One of: bluesky, github, all (<code>all</code> means every platform listed here)</td>
+      <td class="table-desc">Platform scope for <code>blowhorn find</code>. One of: bluesky, github, reddit, all (<code>all</code> means every platform listed here)</td>
     </tr>
     <tr>
       <td><span class="table-key"><code>--pace</code></span></td>
@@ -853,7 +876,9 @@
 </span></span><span class="line"><span class="cl"><span class="term-ps" aria-hidden="true">$ </span>blowhorn find --query <span class="s2">&#34;cloud native&#34;</span> --since 2026-03-01 --until 2026-04-01
 </span></span><span class="line"><span class="cl"><span class="term-ps" aria-hidden="true">$ </span>blowhorn find --query <span class="s2">&#34;kubernetes&#34;</span> --tag meshery --lang en --limit <span class="m">50</span>
 </span></span><span class="line"><span class="cl"><span class="term-ps" aria-hidden="true">$ </span>blowhorn find --platform github --query <span class="s2">&#34;service mesh&#34;</span> --limit <span class="m">25</span>
-</span></span><span class="line"><span class="cl"><span class="term-ps" aria-hidden="true">$ </span>blowhorn find --platform github --query <span class="s2">&#34;meshery&#34;</span> --repo meshery/meshery --type issue --state open</span></span></code></pre></div></div>
+</span></span><span class="line"><span class="cl"><span class="term-ps" aria-hidden="true">$ </span>blowhorn find --platform github --query <span class="s2">&#34;meshery&#34;</span> --repo meshery/meshery --type issue --state open
+</span></span><span class="line"><span class="cl"><span class="term-ps" aria-hidden="true">$ </span>blowhorn find --platform reddit --profile personal --query <span class="s2">&#34;service mesh&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="term-ps" aria-hidden="true">$ </span>blowhorn find --platform reddit --profile personal --query <span class="s2">&#34;gitops&#34;</span> --subreddit kubernetes --sort top --window week</span></span></code></pre></div></div>
   <span class="term-status visually-hidden" role="status" aria-live="polite"></span>
 </figure>
 <p>Output: json with <code>--json</code>, text otherwise.</p>
@@ -861,13 +886,13 @@
   <footer class="docs-page-footer">
     <div class="docs-page-meta">
       <div class="td-page-meta__lastmod">
-  Last modified December 9, 2026
+  Last modified December 15, 2026
 </div>
 <a href="https://github.com/blowhorn-ai/blowhorn-site/edit/master/content/en/docs/reference/cli/find.md" class="docs-page-edit-link" target="_blank" rel="noopener noreferrer">Edit this page</a></div>
   </footer>
 </div><ul class="list-unstyled d-flex justify-content-between align-items-center mb-0 pt-5">
   <li><a href="/docs/reference/cli/diagnostics/" aria-label="Previous - blowhorn diagnostics" class="btn btn-primary"><span class="me-1">←</span>Previous</a></li>
-  <li><a href="/docs/reference/cli/follow/" aria-label="Next - blowhorn follow" class="btn btn-primary">Next<span class="ms-1">→</span></a></li>
+  <li><a href="/docs/reference/cli/findings/" aria-label="Next - blowhorn findings" class="btn btn-primary">Next<span class="ms-1">→</span></a></li>
 </ul>
 
         <div class="docs-rail-cards-end">
@@ -987,7 +1012,7 @@
     <div id="pagefind-search-container" class="pagefind-modal__body"></div>
   </div>
 </div>
-<script src="/js/pagefind-search.min.cdfa592c0e9f6ccfc38627d1202a85bcc87de961bdf7e8b10ea8a521ed3f4fc0.js" defer integrity="sha384-fjph/HssyjkismbYZkDpSCyQCjrP9V7LUIS7BJwYvPVRXW85L0wZUYqdmvAvrhYU"></script>
+<script src="/js/pagefind-search.min.aa25b0e310f74e8f66712b4e7f7b2e2721a19ed26944caf1e768c91a4d0a1452.js" defer integrity="sha384-JTtKRI2L5+G8Ac4PnC1K/mAy/y9DITDC1emmDqXGkBEyRyuTA+MlIDygQGU/wjA9"></script>
 
   </body>
 </html>

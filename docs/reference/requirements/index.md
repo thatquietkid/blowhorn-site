@@ -164,16 +164,16 @@ What each public command needs, and which engine answers it:
 | `auth switch-organization` | - | - | - | - | yes | - | rust | yes | destructive | - | yes |
 | `chrome active-tab` | - | - | - | - | yes | - | rust | no | ro | - | yes |
 | `chrome attach-chrome` | - | - | - | - | - | - | rust | no | destructive | - | yes |
-| `chrome confirm` | - | - | yes | yes | yes | - | rust | no | destructive | - | yes |
+| `chrome confirm` | - | - | yes | yes | yes | - | rust | yes | destructive | - | yes |
 | `chrome create-profile` | - | - | yes | - | - | - | rust | yes | write | - | yes |
 | `chrome discover` | - | - | - | yes | yes | - | rust | yes | destructive | - | yes |
-| `chrome extension-enable` | - | - | yes | - | - | - | rust | no | write | - | yes |
+| `chrome extension-enable` | - | - | yes | - | - | - | rust | yes | write | - | yes |
 | `chrome extension-install` | - | - | yes | - | yes | - | rust | yes | destructive | - | yes |
 | `chrome extension-mode` | - | - | - | - | yes | - | rust | yes | destructive | - | yes |
 | `chrome extension-status` | - | - | - | - | yes | - | rust | yes | ro | - | yes |
 | `chrome map` | - | - | yes | - | - | - | rust | yes | destructive | - | yes |
 | `chrome open` | - | - | yes | - | - | - | rust | yes | write | - | yes |
-| `chrome open-profile` | - | - | yes | - | - | - | rust | no | write | - | yes |
+| `chrome open-profile` | - | - | yes | - | - | - | rust | yes | write | - | yes |
 | `chrome profiles` | - | - | - | - | - | - | rust | yes | ro | - | yes |
 | `chrome remember` | - | - | - | - | - | - | rust | yes | write | - | yes |
 | `chrome spaces-setup` | - | - | yes | - | - | - | rust | no | write | - | yes |
@@ -202,7 +202,9 @@ What each public command needs, and which engine answers it:
 | `diagnostics bundle-preview` | - | - | - | - | - | - | rust | yes | ro | - | yes |
 | `diagnostics case-prepare` | - | - | - | - | yes | - | rust | yes | write | - | yes |
 | `diagnostics case-send` | - | - | - | - | yes | - | rust | yes | write | - | yes |
-| `find` | - | - | - | yes | yes | yes | rust | no | write | - | yes |
+| `find` | >=142, branded | >=1.23.1 | - | yes | yes | yes | rust | no | write | - | yes |
+| `findings list` | - | - | - | - | - | - | rust | yes | ro | - | yes |
+| `findings mark` | - | - | - | - | - | - | rust | yes | destructive | - | yes |
 | `follow` | >=142, branded | >=1.23.1 | yes | yes | yes | yes | rust | no | write | yes | - |
 | `github squatters` | - | - | - | - | yes | yes | rust | no | destructive | - | - |
 | `invite` | >=142, branded | >=1.23.1 | yes | yes | yes | - | rust | no | write | yes | yes |
@@ -210,7 +212,7 @@ What each public command needs, and which engine answers it:
 | `platforms capabilities` | - | - | - | - | - | - | rust | yes | ro | - | yes |
 | `post` | >=142, branded | >=1.23.1 | yes | yes | yes | yes | rust | no | write | yes | yes |
 | `profile accounts` | - | - | - | yes | yes | - | rust | yes | destructive | - | yes |
-| `profile auth` | >=142, branded | >=1.23.1 | yes | yes | yes | yes | rust | no | destructive | - | yes |
+| `profile auth` | >=142, branded | >=1.23.1 | yes | yes | yes | yes | rust | yes | destructive | - | yes |
 | `profile create` | - | - | - | yes | yes | - | rust | yes | write | - | yes |
 | `profile current` | - | - | - | - | - | - | rust | yes | ro | - | yes |
 | `profile delete` | - | - | - | yes | yes | - | rust | yes | destructive | - | yes |
@@ -271,6 +273,7 @@ What each public command needs, and which engine answers it:
 | `unfollow` | - | - | - | yes | yes | yes | rust | no | destructive | - | - |
 | `uninstall` | - | - | yes | yes | yes | - | rust | no | hidden | - | yes |
 | `upgrade` | - | - | - | - | - | - | rust | yes | destructive | - | yes |
+| `watch` | >=142, branded | >=1.23.1 | - | yes | yes | yes | rust | no | write | yes | yes |
 | `withdraw` | >=142, branded | >=1.23.1 | yes | yes | yes | - | rust | no | destructive | yes | yes |
 
 <!-- END commands -->

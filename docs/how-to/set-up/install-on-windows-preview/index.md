@@ -43,6 +43,21 @@ The release also carries `Blowhorn-Preview.cer`, the public half of the
 preview certificate, if you want to compare its fingerprint with the one in
 the release notes. You do not need to import it to install.
 
+## Keep the icon in sight
+
+Blowhorn's icon sits in the notification area, near the clock on your
+taskbar. Windows decides whether a new icon shows there or waits under
+**Show hidden icons**, and Blowhorn cannot change that for you. If you don't
+see the icon:
+
+1. Choose **Show hidden icons** (the **^** arrow near the clock).
+2. Drag the Blowhorn icon onto the taskbar.
+
+If you would rather not drag it, on Windows 11 open **Settings** >
+**Personalization** > **Taskbar** > **Other system tray icons** and turn on
+Blowhorn. If the icon is in neither place, check that **Show in the
+notification area** is on in Blowhorn's own Settings.
+
 ## Run the `blowhorn` command
 
 The installer does not put `blowhorn` on your `PATH` yet, so a terminal does
@@ -124,6 +139,14 @@ is the one the command and the service read, and the other way round.
 
   These were tried on one Windows 11 computer before sign-in; the ones that
   read your account are not yet tried against a real account on Windows.
+- Signing a profile in to Bluesky and YouTube (`blowhorn profile auth`), which
+  the Profiles screen runs: saving a Bluesky app password, which Bluesky
+  checks before it is stored; making one from the bsky.app sign-in in the
+  profile's Google Chrome profile (`--from-chrome`, and the same step when you
+  confirm the accounts in setup); and giving or taking back YouTube's consent,
+  which opens Google's page in your browser. A preview (`--dry-run`) answers
+  for every platform. Tested against stand-ins for Bluesky and Google, not yet
+  against a real account on Windows.
 - Making a support package with `blowhorn diagnostics bundle`, to keep when you
   ask for help. It needs two folders: `--log-dir`, the logs to read, and
   `--output`, a new folder to create (it must not exist yet). In PowerShell,
@@ -156,9 +179,10 @@ is the one the command and the service read, and the other way round.
 
 ## What does not work yet
 
-- Capturing a Slack sign-in for a profile (`blowhorn profile auth --platform
-  slack`): it opens Chrome, so it waits on the Chrome extension below. Capture
-  it on macOS; the Windows app then uses it.
+- Signing in by hand in Chrome (`blowhorn profile auth --platform x`,
+  `linkedin` or `reddit`) and capturing a Slack sign-in (`--platform slack`):
+  they open Chrome through the extension, so they wait on the Chrome extension
+  below. Capture a Slack sign-in on macOS; the Windows app then uses it.
 - Posting to X, LinkedIn, Reddit, Hacker News and Bluesky. A command the
   Windows engine does not answer says so plainly, points you to
   `blowhorn --help` for the ones it does, and changes nothing.
@@ -176,17 +200,24 @@ is the one the command and the service read, and the other way round.
   hello from `extension-status` confirms the extension and host can talk; a
   manifest or registration by itself does not. See
   [Windows extension troubleshooting](/docs/how-to/troubleshoot/extension-connection/#windows-preview).
+- The setup steps after Profiles: confirming the accounts in your Chrome
+  profiles (`blowhorn chrome confirm`), opening a Chrome profile's window
+  (`blowhorn chrome open-profile`) and opening the extension's Chrome Web Store
+  page in the profiles you chose (`blowhorn chrome extension-enable`). They are
+  tested on a throwaway Chrome, not yet on your own signed-in Chrome. On
+  Windows the app registers the Chrome native host itself when setup reaches
+  Getting ready, so setup no longer needs `blowhorn setup`. If a step stops,
+  **Copy details for support** copies the command that failed, the Blowhorn
+  version, the exit code and the reason; it leaves out tokens, email addresses
+  and your user folder's name.
 - From the app on Windows, these are not available yet:
 
-  - the first-run setup step (`blowhorn setup`)
-  - confirming the accounts in your Chrome profiles (`chrome confirm`)
-  - installing the extension in every Chrome profile and turning it on in
-    one (`chrome extension-install --all-profiles`, `chrome extension-enable`)
-  - opening a profile's Chrome window (`chrome open-profile`)
+  - the first-run setup command (`blowhorn setup`), which assumes a Unix shell
+  - installing the extension in every Chrome profile
+    (`chrome extension-install --all-profiles`)
   - the front tab (`chrome active-tab`)
   - stopping every computer (`blowhorn stop --all`)
   - checking sign-ins (`blowhorn profile status --check-sessions`)
-  - signing in to a platform (`blowhorn profile auth`)
   - collecting analytics
   - a dry run of a post (`blowhorn post --dry-run`)
 - The tray icon, notifications and every screen after sign-in: nobody has yet
@@ -297,5 +328,8 @@ one in `%LOCALAPPDATA%\Blowhorn\home` stays, and the app's earlier copy is left
 in `%APPDATA%\Blowhorn Dev\home` for you to compare. To remove Blowhorn, open **Settings, Apps,
 Installed apps**, choose **Blowhorn** and **Uninstall**. The uninstaller
 removes the app, its Chrome connection and its start-at-sign-in task, and
-leaves your data folder alone.
+leaves your data folder alone. It first ends Blowhorn's programs, including
+the one Chrome starts for the extension. If one keeps coming back, the
+uninstaller says so, leaves the app installed and exits with code 2; close what
+restarts it and run it again.
 

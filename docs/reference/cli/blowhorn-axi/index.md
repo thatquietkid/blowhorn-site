@@ -1425,7 +1425,7 @@ Output: text.
 
 ## blowhorn-axi content approve
 
-Approve one activity by number, so a post run may publish it, and record who approved it and when. Approving is a person's act, so a caller marked as an agent or without a terminal is refused in every mode. Needs `--confirm`; without it nothing is approved.
+Approve one activity by number, so a post run may publish it, and record who approved it and when. Where the organization approves posts before they publish, an account without the Decide Content Item Approvals permission is refused. Needs `--confirm`; without it nothing is approved.
 
 ```text
 blowhorn-axi content approve [-h] [--activity ACTIVITY] [--profile PROFILE] [--platform PLATFORM] [--exclude EXCLUDE] [--confirm] [--dry-run]
@@ -3968,7 +3968,7 @@ blowhorn-axi uninstall [-h] [--purge] [--from-trash] [--discard-unsynced-runs] [
 | `--from-trash` | boolean | `false` | The run the app makes on itself after you drag Blowhorn.app to the Trash: purge scope is forced |
 | `--discard-unsynced-runs` | boolean | `false` | Give up the run records waiting in a write-back spool this run removes, instead of refusing |
 | `--bin-dir` | string |  | Where tools/install.sh wrote the launchers (its `--bin-dir`; default ~/.local/bin) |
-| `--venv-dir` | string |  | The virtualenv tools/install.sh created (its `--venv-dir`). Removed only when it holds pyvenv.cfg |
+| `--venv-dir` | string |  | A virtualenv left by an older Python-era install; tools/install.sh no longer creates one. Removed only when it holds pyvenv.cfg |
 | `--profile` | string |  | Profile context (name, comma-delimited names, or `all` alias for all profiles) |
 | `--exclude` | string |  | Profiles to exclude when using `--profile` all |
 | `--confirm` | boolean | `false` | Remove Blowhorn from this machine; without it the run is only previewed and nothing is removed. With `--purge`, `--from-trash` or `--discard-unsynced-runs` this also passes `--yes`, because blowhorn refuses those flags without a prompt or `--yes` |
